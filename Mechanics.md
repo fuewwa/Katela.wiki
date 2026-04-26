@@ -23,6 +23,10 @@ After that, the _katela.iso_ file will appear in the folder. To test it right aw
 make run
 ```
 
+## Drivers
+
+Katela uses drivers for input (keyboard.c) and for [output(vga.c)](https://en.wikipedia.org/wiki/Video_Graphics_Array). The official kernel has a buffer, and if you somehow change its value, the OS will simply crash due to allocated memory. In future versions, there will be more of these drivers, as the functionality will be expanded. The drivers directly convert bytes into text. Without them, you would see either errors, or nothing, or bytes — and there would be a lot of them. Interesting fact: in early builds of the system, there was a bug with the output driver, which caused the entire screen to be flooded with the dollar sign emoji and the letter 'i'
+
 # Standart
 
 Standart is the official update manager of Katela. It is responsible for maintaining Katela itself and for supporting other distributions. If you want to modify the package manager named 'standart', go to _include/standart.h_. Standart helps to find out information about this version of the OS, drivers, and other things. Standart is essentially a separate part of the kernel, but one that is responsible not for data, but for system information
