@@ -30,3 +30,9 @@ Katela uses drivers for input (keyboard.c) and for [output(vga.c)](https://en.wi
 # Standart
 
 Standart is the official update manager of Katela. It is responsible for maintaining Katela itself and for supporting other distributions. If you want to modify the package manager named 'standart', go to _include/standart.h_. Standart helps to find out information about this version of the OS, drivers, and other things. Standart is essentially a separate part of the kernel, but one that is responsible not for data, but for system information
+
+## Swiss
+
+Swiss is a simple, official, and built-in text editor for Katela. You can activate it with the command 'swiss', after which you will see a greeter that says 'Swiss editor (ESC to exit)'. According to that, if you press ESC on your keyboard, you will be able to return to the command line
+
+If you try to delete the previous line, it will start deleting not from the last word, but from the end of the line. Since Katela doesn't have a cursor yet, this is not visible
