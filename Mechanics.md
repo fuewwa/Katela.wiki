@@ -38,5 +38,3 @@ Files have a name, an index, and content. Files are in text format and can be ch
 ## Swiss
 
 Swiss is a simple, official, and built-in text editor for Katela. You can activate it with the command 'swiss', after which you will see a greeter that says 'Swiss editor (ESC to exit)'. According to that, if you press ESC on your keyboard, you will be able to return to the command line
-
-If you try to delete the previous line, it will start deleting not from the last word, but from the end of the line. Since Katela doesn't have a cursor yet, this is not visible
