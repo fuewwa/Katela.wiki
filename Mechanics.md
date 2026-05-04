@@ -31,6 +31,10 @@ Katela uses drivers for input (keyboard.c) and for [output(vga.c)](https://en.wi
 
 Standart is the official update manager of Katela. It is responsible for maintaining Katela itself and for supporting other distributions. If you want to modify the package manager named 'standart', go to _include/standart.h_. Standart helps to find out information about this version of the OS, drivers, and other things. Standart is essentially a separate part of the kernel, but one that is responsible not for data, but for system information
 
+# Filesystem
+
+Files have a name, an index, and content. Files are in text format and can be changed regardless of their status. The file system is an integral part of Katela. There is a limit on creating files and their content to protect against buffer overflow. Files in Katela do not have the usual formats like in other systems. All files have specific content stored in RAM, which has a name — that name is the name of the file you created
+
 ## Swiss
 
 Swiss is a simple, official, and built-in text editor for Katela. You can activate it with the command 'swiss', after which you will see a greeter that says 'Swiss editor (ESC to exit)'. According to that, if you press ESC on your keyboard, you will be able to return to the command line
